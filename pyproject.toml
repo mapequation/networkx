@@ -371,7 +371,8 @@ install-backend-stubs = """pip install --no-deps --pre \
   nx-cugraph-cu11 \
   git+https://github.com/python-graphblas/graphblas-algorithms.git@main \
   git+https://github.com/networkx/nx-parallel.git@main \
-  git+https://github.com/awslabs/nx-neptune.git@main"""
+  git+https://github.com/awslabs/nx-neptune.git@main \
+  infomap"""
 
 [tool.pixi.feature.prerelease.tasks]
 install-prerelease = "pip install --upgrade pip && pip install --pre '.[default,test]' && pip install pytest-mpl && pip list"

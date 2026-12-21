@@ -43,4 +43,6 @@ backend-specific configurations it supports.
    - Seamlessly adds ArangoDB as a persistence layer to NetworkX graphs
 *  - [nx-neptune](https://github.com/awslabs/nx-neptune)
    - Seamlessly offload computation workloads to AWS Neptune Analytics service
+*  - [infomap](https://www.mapequation.org/infomap)
+   - Infomap's C++ engine for the map equation functions, with more flow models and options
 ```
